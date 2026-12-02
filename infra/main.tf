@@ -105,7 +105,7 @@ resource "aws_lambda_function" "contact" {
   function_name    = "intech-contact-form"
   role             = aws_iam_role.fn.arn
   handler          = "index.handler"
-  runtime          = "nodejs22.x"
+  runtime          = "nodejs24.x"
   filename         = data.archive_file.fn.output_path
   source_code_hash = data.archive_file.fn.output_base64sha256
   timeout          = 10
